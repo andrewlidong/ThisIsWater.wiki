@@ -1,5 +1,7 @@
 Welcome to the Water wiki!
 
+[Water Live](http://water.herokuapp.com/#/)
+
 # Water Design Documents
 
 * [MVP List](mvp-list)
