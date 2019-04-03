@@ -1,6 +1,6 @@
-Welcome to the Water wiki!
+Welcome to the ThisIsWater wiki!
 
-[Water Live](http://water.herokuapp.com/#/)
+[ThisIsWater Live](http://thisiswater.herokuapp.com/#/)
 
 # Water Design Documents
 
